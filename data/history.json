@@ -9979,6 +9979,29 @@
       "spot_net_tpex_cum20": -63324774546.0,
       "spot_net_tpex_z": 0.9164186785581996,
       "e_total_broad": -930649556950.0
+    },
+    {
+      "date": "2026-12-15",
+      "spot_net": null,
+      "tx_oi_amount": 0.0,
+      "ssf_oi_amount": 0.0,
+      "taiex_close": 36102.06,
+      "spot_net_tpex": null,
+      "call_oi": 0.0,
+      "call_amt": 0.0,
+      "put_oi": 0.0,
+      "put_amt": 0.0,
+      "p_avg_call": null,
+      "p_avg_put": null,
+      "amount_ratio": null,
+      "contract_ratio": null,
+      "delta_tx": 896678114000.0,
+      "delta_ssf": 73863151000.0,
+      "e_total": 970541265000.0,
+      "amount_ratio_z": null,
+      "spot_net_tpex_cum20": -53957266133.0,
+      "spot_net_tpex_z": null,
+      "e_total_broad": 970541265000.0
     }
   ]
 }
