@@ -10002,6 +10002,29 @@
       "spot_net_tpex_cum20": -53957266133.0,
       "spot_net_tpex_z": null,
       "e_total_broad": 970541265000.0
+    },
+    {
+      "date": "2026-12-17",
+      "spot_net": -9622156445.0,
+      "tx_oi_amount": -785670517000.0,
+      "ssf_oi_amount": -42274072000.0,
+      "taiex_close": 38267.23,
+      "spot_net_tpex": -5049792002.0,
+      "call_oi": 34991.0,
+      "call_amt": 2018711000.0,
+      "put_oi": 13390.0,
+      "put_amt": 347011000.0,
+      "p_avg_call": 1153.845846074705,
+      "p_avg_put": 518.3136669156087,
+      "amount_ratio": 0.17189731467258068,
+      "contract_ratio": 0.3826698293846989,
+      "delta_tx": -785670517000.0,
+      "delta_ssf": -42274072000.0,
+      "e_total": -837566745445.0,
+      "amount_ratio_z": -0.7005929021977326,
+      "spot_net_tpex_cum20": -71855926547.0,
+      "spot_net_tpex_z": -0.28296040640426157,
+      "e_total_broad": -842616537447.0
     }
   ]
 }

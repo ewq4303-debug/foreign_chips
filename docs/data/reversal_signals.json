@@ -1,54 +1,54 @@
 {
   "schema": 2,
-  "data_date": "2026-12-15",
-  "updated_at": "2026-12-17T03:17:28.006294+08:00",
+  "data_date": "2026-12-17",
+  "updated_at": "2026-12-17T23:38:03.504231+08:00",
   "insufficient_data": false,
-  "aligned_n": 435,
+  "aligned_n": 436,
   "verdict": {
     "code": "NEUTRAL",
     "label": "中性／觀察",
     "color": "grey",
-    "flow_score": 1,
+    "flow_score": 3,
     "flow_max": 4,
     "stock_confirmed": true,
-    "warning_active": false,
+    "warning_active": true,
     "confidence": 0
   },
   "signals": {
     "S1_zscore_exit": {
       "triggered": false,
-      "value": -0.22,
+      "value": -0.7,
       "threshold": 2.0,
       "bucket": "flow",
-      "detail": "Z=-0.22：尚未滿足退出條件"
+      "detail": "Z=-0.7：尚未滿足退出條件"
     },
     "S2_pc_reversal": {
       "triggered": true,
-      "value": 0.9,
+      "value": 0.17,
       "threshold": null,
       "bucket": "flow",
       "detail": "Put/Call 反折且賣權單價停漲，避險買盤轉弱"
     },
     "S3_premium_cross": {
-      "triggered": false,
-      "value": 1099.77,
+      "triggered": true,
+      "value": -635.53,
       "threshold": 0,
       "bucket": "flow",
-      "detail": "賣權溢價仍高（1099.77 點），未收斂"
+      "detail": "賣權溢價由正轉負，避險溢價消失"
     },
     "S5_spot_turn": {
-      "triggered": false,
-      "value": 363.21,
+      "triggered": true,
+      "value": -96.22,
       "threshold": null,
       "bucket": "flow",
-      "detail": "現貨賣壓未鬆動"
+      "detail": "現貨賣超急縮（今日 -96.22 億）"
     },
     "S4_cum_turnup": {
       "triggered": true,
-      "value": 8680.37,
+      "value": 1318.18,
       "threshold": 0,
       "bucket": "stock",
-      "detail": "累積 E_Total 斜率翻揚（8680.37 億/5日），結構轉強"
+      "detail": "累積 E_Total 斜率翻揚（1318.18 億/5日），結構轉強"
     },
     "C1_tpex_confirm": {
       "triggered": false,
@@ -62,7 +62,7 @@
   "warnings": {
     "W1_zscore_newhigh": {
       "triggered": false,
-      "value": -0.22,
+      "value": -0.7,
       "threshold": 2.0,
       "detail": "Z-Score 未創新高"
     },
@@ -73,10 +73,10 @@
       "detail": "賣權單價/累積線未同步破底"
     },
     "W3_futures_flip": {
-      "triggered": false,
-      "value": 9705.41,
+      "triggered": true,
+      "value": -8375.67,
       "threshold": -500.0,
-      "detail": "當日 E_Total 仍由期貨偏多對沖"
+      "detail": "當日 E_Total 大幅翻空，期貨不再偏多對沖"
     }
   },
   "config": {
